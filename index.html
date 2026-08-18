@@ -1,0 +1,116 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insulation Resistance</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="author" content="Miguel Ángel Aguilar García">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <header>Insulation Resistance - Cables</header>
+
+    <div class="box-settings" id="form0">
+        <label for="decimals">Decimals(results):</label>
+        <input type="number" inputmode="decimal" min="0" max="2" step="1" value="0" name="decimals" id="decimals" class="data">
+    </div>
+
+    <div class="box-container">
+        <form id="formA">
+            <div class="box">
+                <label>Rated Voltage [V]</label>
+                <label> Length [m]</label>
+                <label">Mega Ohms</label>
+            </div>
+            <div class="box">
+                <input type="number" inputmode="decimal" min="0" value="600" step="1" name="voltage" id="voltage" class="data">
+                <input type="number" inputmode="decimal" min="0" value="30.5" step="1" name="length" id="length" class="data">
+                <input type="text" value="1" name="InsulationResistance" id="InsulationResistance" class="result" >
+            </div>
+
+            <div>The test voltage should be a minimum of 500 V (dc)</div>
+            <div>The minimum acceptable insulation resistance is: R in MΩ = (rated voltage in kilovolts + 1) × 304.8/length in meters (1000/length in feet).</div>
+
+        </form>
+    </div>
+
+    <div>IEEE Std 525-2016</div>
+    <div>IEEE Guide for the Design and Installation of Cable Systems in Substations</div>
+    <div>Annex M (normative) Acceptance testing</div>
+    <div>M.3 Tests</div>
+
+    <div class="box-container">
+        <form id="formB">
+
+            <table>
+                <caption>TABLE 100.1</caption>
+                <caption>Insulation Resistance Test Values Electrical Apparatus and Systems Other Than Rotating Machinery</caption>
+
+                <thead>
+                <tr>
+                    <td>Rating of Equipment (Volts)</td>
+                    <td>Minimum Test Voltage (DC)</td>
+                    <td>Recommended Minimum Insulation Resistance (Megohms)</td>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr><td>250</td><td>500</td><td>25</td></tr>
+                <tr><td>600</td><td>1,000</td><td>100</td></tr>
+                <tr><td>1,000</td><td>1,000</td><td>100</td></tr>
+                <tr><td>2,500</td><td>1,000</td><td>500</td></tr>
+                <tr><td>5,000</td><td>2,500</td><td>1,500</td></tr>
+                <tr><td>8,000</td><td>2,500</td><td>2,500</td></tr>
+                <tr><td>15,000</td><td>2,500</td><td>5,000</td></tr>
+                <tr><td>25,000</td><td>5,000</td><td>10,000</td></tr>
+                <tr><td>34,000</td><td>5,000</td><td>100,000</td></tr>
+                <tr><td>46,000 and above</td><td>5,000</td><td>100,000</td></tr>
+                </tbody>
+
+            </table>
+
+            <div>
+                <strong>Note 1:</strong>
+                In the absence of consensus standards dealing with insulation-resistance tests, the NETA Standards Review Council suggests the above representative values.
+            </div>
+            <div>
+                <strong>Note 2:</strong>
+                Test results are dependent on the temperature of the insulating material and the humidity of the surrounding environment at the time of the test. See Table 100.14 for temperature correction factors.
+            </div>
+            <div>
+                <strong>Note 3:</strong>
+                Insulation-resistance test data may be used to establish a trending pattern. Deviations from the baseline information permit evaluation of the insulation.
+            </div>
+            <div>
+                <strong>Note 4:</strong>
+                For rotating machinery insulation resistance test values, refer to Table 100.11.
+            </div>
+            <div>
+                <strong>Note 5:</strong>
+                For transformer insulation resistance test values, refer to Table 100.5.
+            </div>
+            <div>
+                <strong>Note 6:</strong>
+                For cables, the acceptability for continued energization should not be determined by the recommended minimum insulation resistance values shown above. These values may be used as guidance of typical magnitudes; however, conductor and insulation geometry, temperature, and overall cable length need to be taken into account per the manufacturer’s published data for definitive minimum insulation resistance criteria.
+            </div>
+            <div>
+                <strong>Note 7:</strong>
+                The minimum insulation resistance values do not apply to low-voltage metal-enclosed busways. For minimum insulation resistance values of low-voltage metal-enclosed busways refer to Section 7.4.
+            </div>
+        </form>
+    </div>
+
+    <di> ANSI/NETA ATS-2021 and ANSI/NETA MTS-2023</di>
+    <div>7.INSPECTION AND TEST PROCEDURES</div>
+    <div>7.3.2 Cables, Low-Voltage, 1,000 Volt Maximum</div>
+    <div>B. Electrical Tests</div>
+    <div>2. Perform an insulation-resistance test on each phase/conductor with all other phases/conductors grounded. The applied potential shall be 500 volts dc for 300-volt rated cable and 1000 volts dc for greater than 300-volt rated cable. The test duration shall be one minute.</div>
+</body>
+
+<footer>
+    <p class="text-center-footer"><a href="https://github.com/MiguelAAguilarG" target="_blank">Código</a></p>
+    <p id="Miblog"><a href="https://miguelangelaguilargarcia.blogspot.com/2020/04/herramientas-para-calculos-electricos.html" target="_blank">Más herramientas (cálculos eléctricos)</a></p>
+    <p id="autor" > By Miguel Ángel Aguilar García</p>
+</footer>
+</html>
